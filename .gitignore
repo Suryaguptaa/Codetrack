@@ -39,3 +39,5 @@ desktop.ini
 *.bak
 *.tmp
 *.log
+.env
+.env*
